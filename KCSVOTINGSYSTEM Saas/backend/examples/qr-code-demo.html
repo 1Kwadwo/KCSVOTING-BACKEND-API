@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCS Voting System - QR Code Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .demo-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .demo-section h2 {
+            color: #0066CC;
+            margin-top: 0;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        button {
+            background-color: #0066CC;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #0052A3;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .qr-code-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            border: 2px dashed #ddd;
+        }
+        .qr-code-container img {
+            max-width: 100%;
+            height: auto;
+        }
+        .result-info {
+            background: #e8f4fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .error {
+            background: #ffe6e6;
+            color: #d00;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .loading {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+        .api-info {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            font-family: monospace;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 KCS Voting System - QR Code Demo</h1>
+        
+        <div class="api-info">
+            <strong>API Base URL:</strong> <span id="apiBaseUrl">http://localhost:3000/api</span><br>
+            <strong>Note:</strong> Make sure your backend server is running on port 3000
+        </div>
+
+        <!-- Event QR Code Generator -->
+        <div class="demo-section">
+            <h2>📱 Generate Event QR Code</h2>
+            <div class="form-group">
+                <label for="eventId">Event ID:</label>
+                <input type="text" id="eventId" placeholder="Enter event ID (e.g., 123e4567-e89b-12d3-a456-426614174000)">
+            </div>
+            <div class="form-group">
+                <label for="format">Format:</label>
+                <select id="format">
+                    <option value="dataurl">Data URL (PNG)</option>
+                    <option value="svg">SVG</option>
+                    <option value="buffer">Buffer (Base64)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="width">Width (pixels):</label>
+                <input type="number" id="width" value="400" min="100" max="1000">
+            </div>
+            <div class="form-group">
+                <label for="color">Color:</label>
+                <input type="color" id="color" value="#0066CC">
+            </div>
+            <button onclick="generateEventQRCode()">Generate QR Code</button>
+            <div id="eventResult"></div>
+        </div>
+
+        <!-- Public QR Code Generator -->
+        <div class="demo-section">
+            <h2>🌐 Generate Public QR Code</h2>
+            <div class="form-group">
+                <label for="institutionSlug">Institution Slug:</label>
+                <input type="text" id="institutionSlug" placeholder="Enter institution slug (e.g., university-ghana)">
+            </div>
+            <div class="form-group">
+                <label for="eventSlug">Event Slug:</label>
+                <input type="text" id="eventSlug" placeholder="Enter event slug (e.g., student-council-2024)">
+            </div>
+            <button onclick="generatePublicQRCode()">Generate Public QR Code</button>
+            <div id="publicResult"></div>
+        </div>
+
+        <!-- QR Code Validator -->
+        <div class="demo-section">
+            <h2>✅ Validate QR Code</h2>
+            <div class="form-group">
+                <label for="qrData">QR Code Data (JSON):</label>
+                <textarea id="qrData" rows="4" placeholder='{"eventId":"123e4567-e89b-12d3-a456-426614174000","institutionId":"789e0123-e89b-12d3-a456-426614174002","eventSlug":"student-council-2024","institutionSlug":"university-ghana","timestamp":1703123456789,"signature":"abc123def456"}'></textarea>
+            </div>
+            <button onclick="validateQRCode()">Validate QR Code</button>
+            <div id="validationResult"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE_URL = 'http://localhost:3000/api';
+
+        async function generateEventQRCode() {
+            const eventId = document.getElementById('eventId').value;
+            const format = document.getElementById('format').value;
+            const width = document.getElementById('width').value;
+            const color = document.getElementById('color').value;
+
+            console.log('Generating QR code with:', { eventId, format, width, color });
+
+            if (!eventId) {
+                showError('eventResult', 'Please enter an event ID');
+                return;
+            }
+
+            showLoading('eventResult');
+
+            try {
+                const url = `${API_BASE_URL}/events/${eventId}/qr-code?format=${format}&width=${width}&color=${encodeURIComponent(color)}`;
+                console.log('Fetching URL:', url);
+                
+                const response = await fetch(url);
+                console.log('Response status:', response.status);
+                console.log('Response headers:', response.headers);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+
+                if (data.success) {
+                    showEventResult(data.data, format);
+                } else {
+                    showError('eventResult', data.message || 'Failed to generate QR code');
+                }
+            } catch (error) {
+                console.error('Error details:', error);
+                showError('eventResult', 'Error: ' + error.message);
+            }
+        }
+
+        async function generatePublicQRCode() {
+            const institutionSlug = document.getElementById('institutionSlug').value;
+            const eventSlug = document.getElementById('eventSlug').value;
+
+            console.log('Generating public QR code with:', { institutionSlug, eventSlug });
+
+            if (!institutionSlug || !eventSlug) {
+                showError('publicResult', 'Please enter both institution slug and event slug');
+                return;
+            }
+
+            showLoading('publicResult');
+
+            try {
+                const url = `${API_BASE_URL}/qr-code/public/${institutionSlug}/${eventSlug}?format=dataurl&width=400`;
+                console.log('Fetching URL:', url);
+                
+                const response = await fetch(url);
+                console.log('Response status:', response.status);
+                console.log('Response headers:', response.headers);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+
+                if (data.success) {
+                    showEventResult(data.data, 'dataurl');
+                } else {
+                    showError('publicResult', data.message || 'Failed to generate QR code');
+                }
+            } catch (error) {
+                console.error('Error details:', error);
+                showError('publicResult', 'Error: ' + error.message);
+            }
+        }
+
+        async function validateQRCode() {
+            const qrData = document.getElementById('qrData').value;
+
+            if (!qrData) {
+                showError('validationResult', 'Please enter QR code data');
+                return;
+            }
+
+            showLoading('validationResult');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/qr-code/validate`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ qrData })
+                });
+                const data = await response.json();
+
+                if (data.success) {
+                    showValidationResult(data.data);
+                } else {
+                    showError('validationResult', data.message || 'QR code validation failed');
+                }
+            } catch (error) {
+                showError('validationResult', 'Error: ' + error.message);
+            }
+        }
+
+        function showEventResult(data, format) {
+            const container = document.getElementById('eventResult');
+            let qrCodeHtml = '';
+
+            if (format === 'dataurl') {
+                qrCodeHtml = `<img src="${data.qrCode}" alt="QR Code" style="max-width: 300px;">`;
+            } else if (format === 'svg') {
+                qrCodeHtml = `<div style="max-width: 300px; margin: 0 auto;">${data.qrCode}</div>`;
+            } else {
+                qrCodeHtml = `<div style="word-break: break-all; font-family: monospace; font-size: 12px;">${data.qrCode.substring(0, 100)}...</div>`;
+            }
+
+            container.innerHTML = `
+                <div class="qr-code-container">
+                    ${qrCodeHtml}
+                </div>
+                <div class="result-info">
+                    <strong>Event:</strong> ${data.event.name}<br>
+                    <strong>Event ID:</strong> ${data.event.id}<br>
+                    <strong>Event Slug:</strong> ${data.event.slug}<br>
+                    <strong>Institution Slug:</strong> ${data.event.institutionSlug}<br>
+                    <strong>Voting URL:</strong> <a href="${data.votingUrl}" target="_blank">${data.votingUrl}</a>
+                </div>
+            `;
+        }
+
+        function showValidationResult(data) {
+            const container = document.getElementById('validationResult');
+            container.innerHTML = `
+                <div class="result-info">
+                    <strong>✅ QR Code is Valid!</strong><br>
+                    <strong>Event:</strong> ${data.event.name}<br>
+                    <strong>Event ID:</strong> ${data.event.id}<br>
+                    <strong>Event Slug:</strong> ${data.event.slug}<br>
+                    <strong>Institution Slug:</strong> ${data.event.institutionSlug}<br>
+                    <strong>Is Active:</strong> ${data.event.isActive ? 'Yes' : 'No'}<br>
+                    <strong>Starts At:</strong> ${new Date(data.event.startsAt).toLocaleString()}<br>
+                    <strong>Ends At:</strong> ${new Date(data.event.endsAt).toLocaleString()}<br>
+                    <strong>Voting URL:</strong> <a href="${data.votingUrl}" target="_blank">${data.votingUrl}</a>
+                </div>
+            `;
+        }
+
+        function showLoading(containerId) {
+            document.getElementById(containerId).innerHTML = '<div class="loading">Loading...</div>';
+        }
+
+        function showError(containerId, message) {
+            document.getElementById(containerId).innerHTML = `<div class="error">${message}</div>`;
+        }
+
+        // Load sample QR code data
+        document.addEventListener('DOMContentLoaded', function() {
+            const sampleQRData = {
+                eventId: '123e4567-e89b-12d3-a456-426614174000',
+                institutionId: '789e0123-e89b-12d3-a456-426614174002',
+                eventSlug: 'student-council-2024',
+                institutionSlug: 'university-ghana',
+                timestamp: Date.now(),
+                signature: 'sample-signature'
+            };
+            document.getElementById('qrData').value = JSON.stringify(sampleQRData, null, 2);
+        });
+    </script>
+</body>
+</html>

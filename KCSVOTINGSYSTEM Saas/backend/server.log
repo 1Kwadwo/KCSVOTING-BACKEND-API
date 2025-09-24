@@ -1,0 +1,145 @@
+
+> kcs-voting-backend@1.0.0 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m4:32:28 PM[0m] Starting compilation in watch mode...
+
+[[90m4:32:31 PM[0m] Found 0 errors. Watching for file changes.
+
+🔄 Starting NestJS application...
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +14ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +25ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQrCodeModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInstitutionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mVotesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOtpModule dependencies initialized[39m[38;5;3m +0ms[39m
+✅ NestJS application created successfully
+✅ CORS enabled
+✅ Validation pipe configured
+✅ Global prefix set to /api
+🔄 Starting server on port 3000...
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mWebSocket Gateway initialized[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "leave_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_institution" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/email/:email, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInstitutionsController {/api/institutions}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/slug/:slug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEventsController {/api/events}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/active, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories/:categoryId/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQrCodeController {/api/qr-code}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId/category/:categoryId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/validate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/public/:institutionSlug/:eventSlug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/languages, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/translate/:key, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mVotesController {/api/votes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/candidate/:candidateId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/counts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/initialize, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/confirm, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/status/:reference, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/user/:userId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/webhook, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/callback, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify-and-record, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/dashboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/institution/:institutionId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/activity, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOtpController {/api/otp}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/send, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/resend, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/cleanup, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+[31m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3000[39m[38;5;3m +1ms[39m
+node:net:1939
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1939:16)
+    at listenInCluster (node:net:1996:12)
+    at Server.listen (node:net:2101:7)
+    at ExpressAdapter.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:95:32)
+    at /Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:173:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/src/main.ts:35:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v22.16.0

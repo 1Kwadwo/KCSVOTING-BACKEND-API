@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Expiration Demo - KCS Voting System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        .demo-section {
+            margin-bottom: 40px;
+            padding: 25px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: #f9f9f9;
+        }
+        
+        .demo-section h2 {
+            color: #555;
+            margin-top: 0;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .expiration-presets {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .preset-btn {
+            padding: 10px 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .preset-btn:hover {
+            background: #5a6fd8;
+        }
+        
+        button {
+            background: #667eea;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        button:hover {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+        }
+        
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .result {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+        }
+        
+        .error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+        }
+        
+        .loading {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+        }
+        
+        .qr-code-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .qr-code-container img {
+            max-width: 300px;
+            border: 3px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .qr-info {
+            background: #e8f4fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+        }
+        
+        .qr-info h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            padding: 5px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .info-item:last-child {
+            border-bottom: none;
+        }
+        
+        .info-label {
+            font-weight: 600;
+            color: #555;
+        }
+        
+        .info-value {
+            color: #333;
+        }
+        
+        .expiration-warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        
+        .expiration-critical {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 QR Code Expiration Demo</h1>
+        <p style="text-align: center; color: #666; font-size: 1.1em; margin-bottom: 30px;">
+            Test configurable QR code expiration times for your voting events
+        </p>
+
+        <!-- Event QR Code Generation -->
+        <div class="demo-section">
+            <h2>📱 Generate Event QR Code</h2>
+            <div class="form-group">
+                <label for="eventId">Event ID:</label>
+                <input type="text" id="eventId" placeholder="Enter event ID" value="123e4567-e89b-12d3-a456-426614174000">
+            </div>
+            
+            <div class="form-group">
+                <label for="expirationHours">Expiration Time (hours):</label>
+                <input type="number" id="expirationHours" placeholder="Enter hours" value="24" min="1" max="8760">
+                <div class="expiration-presets">
+                    <button type="button" class="preset-btn" onclick="setExpiration(1)">1 Hour</button>
+                    <button type="button" class="preset-btn" onclick="setExpiration(24)">1 Day</button>
+                    <button type="button" class="preset-btn" onclick="setExpiration(168)">1 Week</button>
+                    <button type="button" class="preset-btn" onclick="setExpiration(720)">1 Month</button>
+                    <button type="button" class="preset-btn" onclick="setExpiration(2160)">3 Months</button>
+                    <button type="button" class="preset-btn" onclick="setExpiration(8760)">1 Year</button>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="format">Format:</label>
+                <select id="format">
+                    <option value="dataurl">Data URL (PNG)</option>
+                    <option value="svg">SVG</option>
+                    <option value="buffer">Buffer (Base64)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="width">Width (pixels):</label>
+                <input type="number" id="width" placeholder="Width" value="400" min="100" max="1000">
+            </div>
+            
+            <div class="form-group">
+                <label for="color">Color:</label>
+                <input type="color" id="color" value="#000000">
+            </div>
+            
+            <button onclick="generateEventQRCode()">Generate QR Code</button>
+            
+            <div id="eventResult" class="result"></div>
+        </div>
+
+        <!-- Public QR Code Generation -->
+        <div class="demo-section">
+            <h2>🌐 Generate Public QR Code</h2>
+            <div class="form-group">
+                <label for="institutionSlug">Institution Slug:</label>
+                <input type="text" id="institutionSlug" placeholder="Enter institution slug" value="test-university">
+            </div>
+            
+            <div class="form-group">
+                <label for="eventSlug">Event Slug:</label>
+                <input type="text" id="eventSlug" placeholder="Enter event slug" value="student-council-2024">
+            </div>
+            
+            <div class="form-group">
+                <label for="publicExpirationHours">Expiration Time (hours):</label>
+                <input type="number" id="publicExpirationHours" placeholder="Enter hours" value="168" min="1" max="8760">
+                <div class="expiration-presets">
+                    <button type="button" class="preset-btn" onclick="setPublicExpiration(24)">1 Day</button>
+                    <button type="button" class="preset-btn" onclick="setPublicExpiration(168)">1 Week</button>
+                    <button type="button" class="preset-btn" onclick="setPublicExpiration(720)">1 Month</button>
+                    <button type="button" class="preset-btn" onclick="setPublicExpiration(2160)">3 Months</button>
+                </div>
+            </div>
+            
+            <button onclick="generatePublicQRCode()">Generate Public QR Code</button>
+            
+            <div id="publicResult" class="result"></div>
+        </div>
+
+        <!-- QR Code Validation -->
+        <div class="demo-section">
+            <h2>✅ Validate QR Code</h2>
+            <div class="form-group">
+                <label for="qrDataToValidate">QR Code Data (JSON):</label>
+                <textarea id="qrDataToValidate" rows="4" placeholder="Paste QR code data here..."></textarea>
+            </div>
+            
+            <button onclick="validateQRCode()">Validate QR Code</button>
+            
+            <div id="validationResult" class="result"></div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE_URL = 'http://localhost:3000/api';
+
+        function setExpiration(hours) {
+            document.getElementById('expirationHours').value = hours;
+        }
+
+        function setPublicExpiration(hours) {
+            document.getElementById('publicExpirationHours').value = hours;
+        }
+
+        async function generateEventQRCode() {
+            const eventId = document.getElementById('eventId').value;
+            const format = document.getElementById('format').value;
+            const width = document.getElementById('width').value;
+            const color = document.getElementById('color').value;
+            const expirationHours = document.getElementById('expirationHours').value;
+
+            console.log('Generating QR code with:', { eventId, format, width, color, expirationHours });
+
+            if (!eventId) {
+                showError('eventResult', 'Please enter an event ID');
+                return;
+            }
+
+            showLoading('eventResult');
+
+            try {
+                const url = `${API_BASE_URL}/events/${eventId}/qr-code?format=${format}&width=${width}&color=${encodeURIComponent(color)}&expirationHours=${expirationHours}`;
+                console.log('Fetching URL:', url);
+                
+                const response = await fetch(url);
+                console.log('Response status:', response.status);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+
+                if (data.success) {
+                    showEventResult(data.data, format, expirationHours);
+                } else {
+                    showError('eventResult', data.message || 'Failed to generate QR code');
+                }
+            } catch (error) {
+                console.error('Error details:', error);
+                showError('eventResult', 'Error: ' + error.message);
+            }
+        }
+
+        async function generatePublicQRCode() {
+            const institutionSlug = document.getElementById('institutionSlug').value;
+            const eventSlug = document.getElementById('eventSlug').value;
+            const expirationHours = document.getElementById('publicExpirationHours').value;
+
+            console.log('Generating public QR code with:', { institutionSlug, eventSlug, expirationHours });
+
+            if (!institutionSlug || !eventSlug) {
+                showError('publicResult', 'Please enter both institution slug and event slug');
+                return;
+            }
+
+            showLoading('publicResult');
+
+            try {
+                const url = `${API_BASE_URL}/qr-code/public/${institutionSlug}/${eventSlug}?format=dataurl&width=400&expirationHours=${expirationHours}`;
+                console.log('Fetching URL:', url);
+                
+                const response = await fetch(url);
+                console.log('Response status:', response.status);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                console.log('Response data:', data);
+
+                if (data.success) {
+                    showEventResult(data.data, 'dataurl', expirationHours);
+                } else {
+                    showError('publicResult', data.message || 'Failed to generate QR code');
+                }
+            } catch (error) {
+                console.error('Error details:', error);
+                showError('publicResult', 'Error: ' + error.message);
+            }
+        }
+
+        async function validateQRCode() {
+            const qrData = document.getElementById('qrDataToValidate').value;
+
+            if (!qrData) {
+                showError('validationResult', 'Please enter QR code data');
+                return;
+            }
+
+            showLoading('validationResult');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/qr-code/validate`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ qrData }),
+                });
+
+                const data = await response.json();
+                console.log('Validation response:', data);
+
+                if (data.success) {
+                    showValidationResult(data.data, true);
+                } else {
+                    showValidationResult(data.data, false, data.message);
+                }
+            } catch (error) {
+                console.error('Validation error:', error);
+                showError('validationResult', 'Error: ' + error.message);
+            }
+        }
+
+        function showEventResult(data, format, expirationHours) {
+            const resultDiv = document.getElementById('eventResult');
+            const expirationDate = new Date(data.expiresAt);
+            const now = new Date();
+            const timeLeft = expirationDate - now;
+            const hoursLeft = Math.max(0, timeLeft / (1000 * 60 * 60));
+
+            let qrCodeDisplay = '';
+            if (format === 'dataurl') {
+                qrCodeDisplay = `<img src="${data.qrCode}" alt="QR Code" style="max-width: 300px; border: 3px solid #ddd; border-radius: 10px;">`;
+            } else if (format === 'svg') {
+                qrCodeDisplay = `<div style="max-width: 300px; margin: 0 auto;">${data.qrCode}</div>`;
+            } else {
+                qrCodeDisplay = `<div style="background: #f0f0f0; padding: 20px; border-radius: 5px; word-break: break-all; font-family: monospace; font-size: 12px;">${data.qrCode}</div>`;
+            }
+
+            let expirationWarning = '';
+            if (hoursLeft < 1) {
+                expirationWarning = '<div class="expiration-critical">⚠️ QR Code expires in less than 1 hour!</div>';
+            } else if (hoursLeft < 24) {
+                expirationWarning = '<div class="expiration-warning">⚠️ QR Code expires in less than 24 hours</div>';
+            }
+
+            resultDiv.innerHTML = `
+                <div class="success">
+                    <h3>✅ QR Code Generated Successfully!</h3>
+                    <div class="qr-code-container">
+                        ${qrCodeDisplay}
+                    </div>
+                    <div class="qr-info">
+                        <h3>📋 QR Code Information</h3>
+                        <div class="info-item">
+                            <span class="info-label">Event ID:</span>
+                            <span class="info-value">${data.event.id}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Event Name:</span>
+                            <span class="info-value">${data.event.name}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Institution:</span>
+                            <span class="info-value">${data.event.institutionSlug}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Expiration Time:</span>
+                            <span class="info-value">${expirationHours} hours</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Expires At:</span>
+                            <span class="info-value">${expirationDate.toLocaleString()}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Time Remaining:</span>
+                            <span class="info-value">${Math.round(hoursLeft * 100) / 100} hours</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Voting URL:</span>
+                            <span class="info-value"><a href="${data.votingUrl}" target="_blank">${data.votingUrl}</a></span>
+                        </div>
+                    </div>
+                    ${expirationWarning}
+                    <div style="margin-top: 15px;">
+                        <button onclick="copyToClipboard('${data.qrCode}')" style="width: auto; margin-right: 10px;">📋 Copy QR Code Data</button>
+                        <button onclick="copyToClipboard('${data.votingUrl}')" style="width: auto;">🔗 Copy Voting URL</button>
+                    </div>
+                </div>
+            `;
+            resultDiv.style.display = 'block';
+        }
+
+        function showValidationResult(data, isValid, message = '') {
+            const resultDiv = document.getElementById('validationResult');
+            
+            if (isValid) {
+                const expirationDate = data.expiresAt ? new Date(data.expiresAt) : null;
+                const remainingTime = data.remainingTime || 0;
+                
+                let expirationInfo = '';
+                if (expirationDate) {
+                    expirationInfo = `
+                        <div class="info-item">
+                            <span class="info-label">Expires At:</span>
+                            <span class="info-value">${expirationDate.toLocaleString()}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Time Remaining:</span>
+                            <span class="info-value">${remainingTime} hours</span>
+                        </div>
+                    `;
+                }
+
+                resultDiv.innerHTML = `
+                    <div class="success">
+                        <h3>✅ QR Code is Valid!</h3>
+                        <div class="qr-info">
+                            <h3>📋 Validation Information</h3>
+                            <div class="info-item">
+                                <span class="info-label">Event ID:</span>
+                                <span class="info-value">${data.event.id}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Event Name:</span>
+                                <span class="info-value">${data.event.name}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Institution:</span>
+                                <span class="info-value">${data.event.institutionSlug}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Event Active:</span>
+                                <span class="info-value">${data.event.isActive ? 'Yes' : 'No'}</span>
+                            </div>
+                            ${expirationInfo}
+                            <div class="info-item">
+                                <span class="info-label">Voting URL:</span>
+                                <span class="info-value"><a href="${data.votingUrl}" target="_blank">${data.votingUrl}</a></span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                resultDiv.innerHTML = `
+                    <div class="error">
+                        <h3>❌ QR Code Validation Failed</h3>
+                        <p><strong>Reason:</strong> ${message}</p>
+                        ${data ? `
+                            <div class="qr-info">
+                                <h3>📋 Additional Information</h3>
+                                <div class="info-item">
+                                    <span class="info-label">Remaining Time:</span>
+                                    <span class="info-value">${data.remainingTime || 0} hours</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Is Expired:</span>
+                                    <span class="info-value">${data.isExpired ? 'Yes' : 'No'}</span>
+                                </div>
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }
+            
+            resultDiv.style.display = 'block';
+        }
+
+        function showError(elementId, message) {
+            const resultDiv = document.getElementById(elementId);
+            resultDiv.innerHTML = `<div class="error"><h3>❌ Error</h3><p>${message}</p></div>`;
+            resultDiv.style.display = 'block';
+        }
+
+        function showLoading(elementId) {
+            const resultDiv = document.getElementById(elementId);
+            resultDiv.innerHTML = `<div class="loading"><h3>⏳ Loading...</h3><p>Please wait while we generate your QR code...</p></div>`;
+            resultDiv.style.display = 'block';
+        }
+
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Copied to clipboard!');
+            }).catch(err => {
+                console.error('Failed to copy: ', err);
+                alert('Failed to copy to clipboard');
+            });
+        }
+
+        // Auto-populate QR data for validation demo
+        document.addEventListener('DOMContentLoaded', function() {
+            const sampleQRData = {
+                eventId: "123e4567-e89b-12d3-a456-426614174000",
+                institutionId: "550e8400-e29b-41d4-a716-446655440000",
+                eventSlug: "student-council-2024",
+                institutionSlug: "test-university",
+                timestamp: Date.now(),
+                expiresAt: Date.now() + (24 * 60 * 60 * 1000), // 24 hours from now
+                signature: "abc123def456"
+            };
+            
+            document.getElementById('qrDataToValidate').value = JSON.stringify(sampleQRData, null, 2);
+        });
+    </script>
+</body>
+</html>
+
+
