@@ -15,6 +15,7 @@ import { OtpModule } from './otp/otp.module';
 import { QrCodeModule } from './qr-code/qr-code.module';
 // import { AppI18nModule } from './i18n/i18n.module';
 import { WebSocketModule } from './websocket/websocket.module';
+import { DevModule } from './dev/dev.module';
 import { AppController } from './app.controller';
 
 @Module({
@@ -44,7 +45,9 @@ import { AppController } from './app.controller';
     OtpModule,
     QrCodeModule,
     // AppI18nModule,
-    WebSocketModule
+    WebSocketModule,
+    // Dev-only modules
+    ...(process.env.NODE_ENV === 'development' ? [DevModule] : [])
   ],
   controllers: [AppController]
 })

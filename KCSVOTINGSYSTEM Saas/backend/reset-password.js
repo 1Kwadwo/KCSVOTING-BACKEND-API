@@ -13,7 +13,7 @@ async function resetPassword() {
         port: 5432,
         username: 'postgres',
         password: 'password',
-        database: 'kcs_voting_system',
+        database: 'kcsvoting',
         entities: ['./dist/database/entities/*.entity.js'],
         synchronize: false,
       },
@@ -60,11 +60,10 @@ async function resetPassword() {
       // Create new user
       const newUser = userRepository.create({
         email: 'kwadwocode7@gmail.com',
-        password: '$2b$10$W.K0barueKi1teGnBhWkxePnSJnVuPIhBiVeYvx861om4pWDAXDDC', // password123
+        passwordHash: '$2b$10$W.K0barueKi1teGnBhWkxePnSJnVuPIhBiVeYvx861om4pWDAXDDC', // password123
         role: 'admin',
         isVerified: true,
-        firstName: 'Kwadwo',
-        lastName: 'Code'
+        fullName: 'Kwadwo Code'
       });
       
       await userRepository.save(newUser);
@@ -73,7 +72,7 @@ async function resetPassword() {
       console.log('✅ User found, updating password...');
       
       // Update password
-      user.password = '$2b$10$W.K0barueKi1teGnBhWkxePnSJnVuPIhBiVeYvx861om4pWDAXDDC'; // password123
+      user.passwordHash = '$2b$10$W.K0barueKi1teGnBhWkxePnSJnVuPIhBiVeYvx861om4pWDAXDDC'; // password123
       user.isVerified = true;
       
       await userRepository.save(user);

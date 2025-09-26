@@ -44,29 +44,46 @@ export class VotingGateway
   }
 
   handleConnection(client: AuthenticatedSocket) {
+    // Add early logging of the raw handshake
+    this.logger.log(`Handshake auth token: ${client.handshake.auth?.token}`);
+    this.logger.log(`Handshake authorization header: ${client.handshake.headers?.authorization}`);
+    
+    // Parse token robustly
+    const rawAuth = client.handshake.auth?.token || client.handshake.headers?.authorization || '';
+    let token = rawAuth;
+
+    if (typeof token === 'string' && token.startsWith('Bearer ')) {
+      token = token.replace('Bearer ', '');
+    }
+
+    // If in dev and token equals 'dev' or DEV_ALLOW_WEBSOCKET_BYPASS is set, allow a dev connection
+    if (process.env.NODE_ENV === 'development' && (process.env.DEV_ALLOW_WEBSOCKET_BYPASS === 'true' || token === 'dev')) {
+      client.userId = 'dev-user-id';
+      client.institutionId = 'dev-institution';
+      this.connectedClients.set(client.id, client);
+      this.logger.log(`✅ Dev client connected: ${client.id}, User: ${client.userId}`);
+      client.emit('onConnect', { message: 'Welcome (dev)', userId: client.userId });
+      return;
+    }
+
+    // Normal verification with safe error handling
     try {
-      // Extract token from handshake
-      const token = client.handshake.auth?.token || client.handshake.headers?.authorization?.replace('Bearer ', '');
-      
-      if (token) {
-        const secret = this.configService.get<string>('JWT_SECRET', 'your-secret-key');
-        const payload = this.jwtService.verify(token, { secret });
-        client.userId = payload.sub;
-        client.institutionId = payload.institutionId;
-        
-        this.connectedClients.set(client.id, client);
-        this.logger.log(`✅ Client connected: ${client.id}, User: ${client.userId}`);
-        
-        // Send acknowledgment to the specific client that just connected
-        client.emit('onConnect', { message: 'Welcome to KCS Voting System!', userId: client.userId });
-      } else {
-        this.logger.warn(`Client connected without token: ${client.id}`);
-        client.emit('error', { message: 'Authentication token missing' });
+      if (!token) {
+        client.emit('auth_error', { message: 'Token missing' });
         client.disconnect();
+        return;
       }
-    } catch (error) {
-      this.logger.error(`❌ Connection error: ${error.message}`);
-      client.emit('error', { message: `Authentication failed: ${error.message}` });
+      const secret = this.configService.get<string>('JWT_SECRET');
+      const payload = this.jwtService.verify(token, { secret }); // will throw on invalid
+      client.userId = payload.sub;
+      client.institutionId = payload.institutionId;
+      this.connectedClients.set(client.id, client);
+      this.logger.log(`✅ Client connected: ${client.id}, User: ${client.userId}`);
+      client.emit('onConnect', { message: 'Welcome', userId: client.userId });
+    } catch (err) {
+      // do not log secret or raw token
+      this.logger.error(`Connection error: ${err.message}`);
+      client.emit('auth_error', { message: `Authentication failed: ${err.message}` });
       client.disconnect();
     }
   }

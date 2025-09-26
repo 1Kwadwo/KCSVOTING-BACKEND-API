@@ -59,7 +59,7 @@ let AuthController = class AuthController {
                 institutionId: registerDto.institutionId || null,
                 phoneNumber: registerDto.phoneNumber || null
             });
-            await this.otpService.sendOtp(registerDto.email, 'email_verification');
+            await this.otpService.generateOtp(registerDto.email, 'email_verification');
             return {
                 success: true,
                 message: 'Registration successful. Please check your email for verification code.',

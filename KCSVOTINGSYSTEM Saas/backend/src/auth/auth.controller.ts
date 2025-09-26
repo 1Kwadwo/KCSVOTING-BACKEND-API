@@ -60,7 +60,7 @@ export class AuthController {
       });
 
       // Send OTP for email verification
-      await this.otpService.sendOtp(registerDto.email, 'email_verification');
+      await this.otpService.generateOtp(registerDto.email, 'email_verification');
 
       return {
         success: true,

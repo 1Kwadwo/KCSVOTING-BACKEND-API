@@ -30,26 +30,38 @@ let VotingGateway = VotingGateway_1 = class VotingGateway {
         this.logger.log('WebSocket Gateway initialized');
     }
     handleConnection(client) {
-        try {
-            const token = client.handshake.auth?.token || client.handshake.headers?.authorization?.replace('Bearer ', '');
-            if (token) {
-                const secret = this.configService.get('JWT_SECRET', 'your-secret-key');
-                const payload = this.jwtService.verify(token, { secret });
-                client.userId = payload.sub;
-                client.institutionId = payload.institutionId;
-                this.connectedClients.set(client.id, client);
-                this.logger.log(`✅ Client connected: ${client.id}, User: ${client.userId}`);
-                client.emit('onConnect', { message: 'Welcome to KCS Voting System!', userId: client.userId });
-            }
-            else {
-                this.logger.warn(`Client connected without token: ${client.id}`);
-                client.emit('error', { message: 'Authentication token missing' });
-                client.disconnect();
-            }
+        this.logger.log(`Handshake auth token: ${client.handshake.auth?.token}`);
+        this.logger.log(`Handshake authorization header: ${client.handshake.headers?.authorization}`);
+        const rawAuth = client.handshake.auth?.token || client.handshake.headers?.authorization || '';
+        let token = rawAuth;
+        if (typeof token === 'string' && token.startsWith('Bearer ')) {
+            token = token.replace('Bearer ', '');
         }
-        catch (error) {
-            this.logger.error(`❌ Connection error: ${error.message}`);
-            client.emit('error', { message: `Authentication failed: ${error.message}` });
+        if (process.env.NODE_ENV === 'development' && (process.env.DEV_ALLOW_WEBSOCKET_BYPASS === 'true' || token === 'dev')) {
+            client.userId = 'dev-user-id';
+            client.institutionId = 'dev-institution';
+            this.connectedClients.set(client.id, client);
+            this.logger.log(`✅ Dev client connected: ${client.id}, User: ${client.userId}`);
+            client.emit('onConnect', { message: 'Welcome (dev)', userId: client.userId });
+            return;
+        }
+        try {
+            if (!token) {
+                client.emit('auth_error', { message: 'Token missing' });
+                client.disconnect();
+                return;
+            }
+            const secret = this.configService.get('JWT_SECRET');
+            const payload = this.jwtService.verify(token, { secret });
+            client.userId = payload.sub;
+            client.institutionId = payload.institutionId;
+            this.connectedClients.set(client.id, client);
+            this.logger.log(`✅ Client connected: ${client.id}, User: ${client.userId}`);
+            client.emit('onConnect', { message: 'Welcome', userId: client.userId });
+        }
+        catch (err) {
+            this.logger.error(`Connection error: ${err.message}`);
+            client.emit('auth_error', { message: `Authentication failed: ${err.message}` });
             client.disconnect();
         }
     }

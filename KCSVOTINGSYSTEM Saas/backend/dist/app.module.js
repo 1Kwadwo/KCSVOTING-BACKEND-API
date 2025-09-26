@@ -23,6 +23,7 @@ const audit_module_1 = require("./audit/audit.module");
 const otp_module_1 = require("./otp/otp.module");
 const qr_code_module_1 = require("./qr-code/qr-code.module");
 const websocket_module_1 = require("./websocket/websocket.module");
+const dev_module_1 = require("./dev/dev.module");
 const app_controller_1 = require("./app.controller");
 let AppModule = class AppModule {
 };
@@ -51,7 +52,8 @@ exports.AppModule = AppModule = __decorate([
             audit_module_1.AuditModule,
             otp_module_1.OtpModule,
             qr_code_module_1.QrCodeModule,
-            websocket_module_1.WebSocketModule
+            websocket_module_1.WebSocketModule,
+            ...(process.env.NODE_ENV === 'development' ? [dev_module_1.DevModule] : [])
         ],
         controllers: [app_controller_1.AppController]
     })

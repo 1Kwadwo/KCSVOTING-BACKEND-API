@@ -85,7 +85,7 @@ let AuthService = class AuthService {
         });
         const hashedRefresh = await bcrypt.hash(refreshToken, 10);
         await this.usersService.updateRefreshToken(user.id, hashedRefresh);
-        await this.auditService.log('USER_LOGIN', user.institutionId || null, user.id, null);
+        await this.auditService.log('USER_LOGIN', user.id, user.institutionId || null, null);
         return { accessToken, refreshToken };
     }
     async register(data) {
@@ -102,7 +102,7 @@ let AuthService = class AuthService {
             phoneNumber: data.phoneNumber || null,
             isVerified: false
         });
-        await this.auditService.log('USER_REGISTER', data.institutionId || null, user.id, null);
+        await this.auditService.log('USER_REGISTER', user.id, null, null);
         return {
             success: true,
             message: 'Registration successful. Please check your email for verification code.',

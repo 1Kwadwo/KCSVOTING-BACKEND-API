@@ -2,130 +2,137 @@
 > kcs-voting-backend@1.0.0 start:dev
 > nest start --watch
 
-[2J[3J[H[[90m4:32:28 PM[0m] Starting compilation in watch mode...
+[2J[3J[H[[90m1:56:36 PM[0m] Starting compilation in watch mode...
 
-[[90m4:32:31 PM[0m] Found 0 errors. Watching for file changes.
+[[90m1:56:43 PM[0m] Found 0 errors. Watching for file changes.
 
 🔄 Starting NestJS application...
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +14ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +16ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +9ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +25ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQrCodeModule dependencies initialized[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInstitutionsModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mVotesModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOtpModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +19ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +21ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +1ms[39m
+DevController initialized
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDevModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +90ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQrCodeModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInstitutionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mVotesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOtpModule dependencies initialized[39m[38;5;3m +0ms[39m
 ✅ NestJS application created successfully
 ✅ CORS enabled
 ✅ Validation pipe configured
 ✅ Global prefix set to /api
-🔄 Starting server on port 3000...
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mWebSocket Gateway initialized[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_event" message[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "leave_event" message[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_institution" message[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PUT} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/email/:email, GET} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInstitutionsController {/api/institutions}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/slug/:slug, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, PUT} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, DELETE} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEventsController {/api/events}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, GET} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/active, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, PUT} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, DELETE} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id/qr-code, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories/:categoryId/qr-code, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQrCodeController {/api/qr-code}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId/category/:categoryId, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/validate, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/public/:institutionSlug/:eventSlug, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/languages, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/translate/:key, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mVotesController {/api/votes}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/candidate/:candidateId, GET} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/counts, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/:id/status, PUT} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/initialize, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/confirm, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/status/:reference, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/user/:userId, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/webhook, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/callback, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify-and-record, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/dashboard}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/stats, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/institution/:institutionId/stats, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/activity, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOtpController {/api/otp}:[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/send, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify-email, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/resend, POST} route[39m[38;5;3m +1ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/status, GET} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/cleanup, POST} route[39m[38;5;3m +0ms[39m
-[32m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
-[31m[Nest] 61498  - [39m09/24/2025, 4:32:32 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3000[39m[38;5;3m +1ms[39m
+🔄 Starting server on port 3001...
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mWebSocket Gateway initialized[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "leave_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_institution" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/email/:email, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOtpController {/api/otp}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/send, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/resend, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/cleanup, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInstitutionsController {/api/institutions}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/slug/:slug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEventsController {/api/events}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/active, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories/:categoryId/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQrCodeController {/api/qr-code}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId/category/:categoryId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/validate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/public/:institutionSlug/:eventSlug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/languages, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/translate/:key, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mVotesController {/api/votes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/candidate/:candidateId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/counts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/initialize, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/confirm, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/status/:reference, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/user/:userId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/webhook, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/callback, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify-and-record, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/dashboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/institution/:institutionId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/event/:eventId/stats, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/activity, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDevController {/api/dev}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dev/test-token, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +12ms[39m
+[31m[Nest] 49701  - [39m09/25/2025, 1:56:45 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
 node:net:1939
     const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
                ^
 
-Error: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3001
     at Server.setupListenHandle [as _listen2] (node:net:1939:16)
     at listenInCluster (node:net:1996:12)
     at Server.listen (node:net:2101:7)
@@ -139,7 +146,785 @@ Error: listen EADDRINUSE: address already in use :::3000
   errno: -48,
   syscall: 'listen',
   address: '::',
-  port: 3000
+  port: 3001
 }
 
 Node.js v22.16.0
+[2J[3J[H[[90m10:16:46 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m10:16:47 PM[0m] Found 0 errors. Watching for file changes.
+
+🔄 Starting NestJS application...
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +12ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +5ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+DevController initialized
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDevModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +22ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQrCodeModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInstitutionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mVotesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOtpModule dependencies initialized[39m[38;5;3m +0ms[39m
+✅ NestJS application created successfully
+✅ CORS enabled
+✅ Validation pipe configured
+✅ Global prefix set to /api
+🔄 Starting server on port 3001...
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mWebSocket Gateway initialized[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "leave_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_institution" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/email/:email, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOtpController {/api/otp}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/send, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/resend, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/cleanup, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInstitutionsController {/api/institutions}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/slug/:slug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEventsController {/api/events}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/active, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories/:categoryId/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQrCodeController {/api/qr-code}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId/category/:categoryId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/validate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/public/:institutionSlug/:eventSlug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/languages, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/translate/:key, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mVotesController {/api/votes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/candidate/:candidateId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/counts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/initialize, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/confirm, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/status/:reference, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/user/:userId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/webhook, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/callback, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify-and-record, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/dashboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/institution/:institutionId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/activity, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDevController {/api/dev}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dev/test-token, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
+[31m[Nest] 68240  - [39m09/25/2025, 10:16:48 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1939
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1939:16)
+    at listenInCluster (node:net:1996:12)
+    at Server.listen (node:net:2101:7)
+    at ExpressAdapter.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:95:32)
+    at /Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:173:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/src/main.ts:35:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.16.0
+[2J[3J[H[[90m10:21:20 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m10:21:20 PM[0m] Found 0 errors. Watching for file changes.
+
+🔄 Starting NestJS application...
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDatabaseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +6ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+DevController initialized
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDevModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRedisModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWebSocketModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +24ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQrCodeModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mInstitutionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mVotesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEventsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOtpModule dependencies initialized[39m[38;5;3m +1ms[39m
+✅ NestJS application created successfully
+✅ CORS enabled
+✅ Validation pipe configured
+✅ Global prefix set to /api
+🔄 Starting server on port 3001...
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mWebSocket Gateway initialized[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_event" message[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "leave_event" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mVotingGateway subscribed to the "join_institution" message[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/email/:email, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOtpController {/api/otp}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/send, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/verify-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/resend, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/otp/cleanup, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mInstitutionsController {/api/institutions}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/slug/:slug, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/institutions/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEventsController {/api/events}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/active, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/categories/:categoryId/candidates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:id/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/events/:eventId/categories/:categoryId/qr-code, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQrCodeController {/api/qr-code}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/event/:eventId/category/:categoryId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/validate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/public/:institutionSlug/:eventSlug, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/languages, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/qr-code/translate/:key, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mVotesController {/api/votes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/candidate/:candidateId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/counts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/votes/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentsController {/api/payments}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/initialize, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/confirm, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/status/:reference, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/user/:userId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/webhook, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/callback, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/payments/verify-and-record, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/dashboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/institution/:institutionId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/event/:eventId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dashboard/activity, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDevController {/api/dev}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dev/test-token, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+[31m[Nest] 69020  - [39m09/25/2025, 10:21:21 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +0ms[39m
+node:net:1939
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1939:16)
+    at listenInCluster (node:net:1996:12)
+    at Server.listen (node:net:2101:7)
+    at ExpressAdapter.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:95:32)
+    at /Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:183:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/node_modules/@nestjs/core/nest-application.js:173:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/harrisonessuakwadwobraimah/KCSVOTINGSYSTEM Saas/backend/src/main.ts:35:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.16.0
+XVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MjczMzgsImV4cCI6MTc1ODg0ODkzOH0.A-8N0Lz2aFtLIWMcvTuqquOfelbY51WO5pH-Jp-sL0A[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:08:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:08:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: NdJULdfQTw_StIE6AABl, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:10:56 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: NdJULdfQTw_StIE6AABl[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:11:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjc0NjEsImV4cCI6MTc1ODg0OTA2MX0.7sggeooVNpXVwH6DriNK8et7E_vpa_4HSJGCjQhJ7Cs[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:11:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:11:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: uR4JHxJPurWqYeJ6AABn, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:12:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: uR4JHxJPurWqYeJ6AABn[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjc0NjEsImV4cCI6MTc1ODg0OTA2MX0.7sggeooVNpXVwH6DriNK8et7E_vpa_4HSJGCjQhJ7Cs[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: oyqRZFWFDGhUvkrNAABp, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: oyqRZFWFDGhUvkrNAABp[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjc3NDAsImV4cCI6MTc1ODg0OTM0MH0.icZokywx44VCd4XdAbQ3_jFXPcVuW8ZZeWyjZ41Rb3M[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:15:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: KS7KtVN2RbchUw5SAABr, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:17:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: KS7KtVN2RbchUw5SAABr[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:20:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjc3NDAsImV4cCI6MTc1ODg0OTM0MH0.icZokywx44VCd4XdAbQ3_jFXPcVuW8ZZeWyjZ41Rb3M[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:20:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:20:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: aIP1YORnqGAx0_H7AABt, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: aIP1YORnqGAx0_H7AABt[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MjU2MjcsImV4cCI6MTc1ODg0NzIyN30.XyhqQyRFAWPVormk6eXQ0V3nPKHyfh3QHqoEBMPjmZQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: L_ygbqCXnQzlqczCAABv, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjg0NDMsImV4cCI6MTc1ODg1MDA0M30.C-9fCjnohZYUHHjMtlSeng-bs8bjuXf31K0JozIj7QA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: yHDbDYnZtM0vd558AABx, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: yHDbDYnZtM0vd558AABx[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:26 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjg0NDYsImV4cCI6MTc1ODg1MDA0Nn0.RbbPPY9FimH1_oGWYiVsDvYuxrXsBMQanuXLPcjY3iI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:26 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:27:26 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 3u6MuzKTaFrXYDc8AABz, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:28:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: L_ygbqCXnQzlqczCAABv[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:36:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 3u6MuzKTaFrXYDc8AABz[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:37:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjg0NDYsImV4cCI6MTc1ODg1MDA0Nn0.RbbPPY9FimH1_oGWYiVsDvYuxrXsBMQanuXLPcjY3iI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:37:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:37:23 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: g8SzYH2fdU1Sw9SjAAB1, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:38:08 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: g8SzYH2fdU1Sw9SjAAB1[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:38:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjg0NDYsImV4cCI6MTc1ODg1MDA0Nn0.RbbPPY9FimH1_oGWYiVsDvYuxrXsBMQanuXLPcjY3iI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:38:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:38:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: h2ED6kptWNYy7TkZAAB3, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 7:45:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: h2ED6kptWNYy7TkZAAB3[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MDY3MDIsImV4cCI6MTc1ODgyODMwMn0.oyifjmDG_eDODglVRxoAKAKHe9cg6OA4rT8UJ-mq-TQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: YouofesE5wx2pAahAAB6, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzExMjYsImV4cCI6MTc1ODg1MjcyNn0.65_25lkI6Q4wvtkvhKN7qZBs1P2Oj9c0oyqxKfGfGrc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: BagVyk8shhW0648gAAB8, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:07 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: BagVyk8shhW0648gAAB8[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:12:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: YouofesE5wx2pAahAAB6[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:13:43 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mjg0NDYsImV4cCI6MTc1ODg1MDA0Nn0.RbbPPY9FimH1_oGWYiVsDvYuxrXsBMQanuXLPcjY3iI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:13:43 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:13:43 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 0dr1WQ3sBcF9_FrxAAB-, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:14:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 0dr1WQ3sBcF9_FrxAAB-[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:14:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzEyNDIsImV4cCI6MTc1ODg1Mjg0Mn0.us-jSJHLgzRCbTHRyxusF22NK23ZB2MJBTayHZUUrZU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:14:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:14:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: OUXSmkh8Nm2e2QHmAACA, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:16:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: OUXSmkh8Nm2e2QHmAACA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:18:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzEyNDIsImV4cCI6MTc1ODg1Mjg0Mn0.us-jSJHLgzRCbTHRyxusF22NK23ZB2MJBTayHZUUrZU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:18:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:18:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: fK5LYjzKvvm7LNpPAACC, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: fK5LYjzKvvm7LNpPAACC[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzEyNDIsImV4cCI6MTc1ODg1Mjg0Mn0.us-jSJHLgzRCbTHRyxusF22NK23ZB2MJBTayHZUUrZU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 84-36EIFj7COQVLcAACE, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 84-36EIFj7COQVLcAACE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE1OTIsImV4cCI6MTc1ODg1MzE5Mn0.Tw7nfH5Mtay8WHl1zv6ELNt2FeNbsHXs-UFXsxDRgBM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:19:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 1AanxPYITNKtUzIvAACG, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:21:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 1AanxPYITNKtUzIvAACG[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:21:32 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE1OTIsImV4cCI6MTc1ODg1MzE5Mn0.Tw7nfH5Mtay8WHl1zv6ELNt2FeNbsHXs-UFXsxDRgBM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:21:32 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:21:32 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: bmRHUR9sNqbkxBGtAACI, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:22:17 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: bmRHUR9sNqbkxBGtAACI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:23:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE1OTIsImV4cCI6MTc1ODg1MzE5Mn0.Tw7nfH5Mtay8WHl1zv6ELNt2FeNbsHXs-UFXsxDRgBM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:23:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:23:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: vbvbtfxFIIi7RYuKAACK, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:16 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: vbvbtfxFIIi7RYuKAACK[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE1OTIsImV4cCI6MTc1ODg1MzE5Mn0.Tw7nfH5Mtay8WHl1zv6ELNt2FeNbsHXs-UFXsxDRgBM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: hYd2xvORbqIQoqPoAACM, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: hYd2xvORbqIQoqPoAACM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE4OTEsImV4cCI6MTc1ODg1MzQ5MX0.Wz2kA15rTSqslVu_W_yQNlxWyF5JjW-S84LqlQGSfZc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:24:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: t7HWW48BzDwGKvwtAACO, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:26 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: t7HWW48BzDwGKvwtAACO[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzE4OTEsImV4cCI6MTc1ODg1MzQ5MX0.Wz2kA15rTSqslVu_W_yQNlxWyF5JjW-S84LqlQGSfZc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: pVNRkPyU_q7LgskVAACQ, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: pVNRkPyU_q7LgskVAACQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIwMTksImV4cCI6MTc1ODg1MzYxOX0.BXqvumrYo5vAc21fbAQJyAooeZvVP24llf1ebIQUEAA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:26:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: yHqeAxsniwlojMbuAACS, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:27:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: yHqeAxsniwlojMbuAACS[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:27:16 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIwMTksImV4cCI6MTc1ODg1MzYxOX0.BXqvumrYo5vAc21fbAQJyAooeZvVP24llf1ebIQUEAA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:27:16 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:27:16 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 9MX_1IPGME2TZS-YAACU, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:28:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 9MX_1IPGME2TZS-YAACU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:28:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIwMTksImV4cCI6MTc1ODg1MzYxOX0.BXqvumrYo5vAc21fbAQJyAooeZvVP24llf1ebIQUEAA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:28:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:28:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: ozIKmYXL0zRKK1zhAACW, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:31:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: ozIKmYXL0zRKK1zhAACW[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:32:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIwMTksImV4cCI6MTc1ODg1MzYxOX0.BXqvumrYo5vAc21fbAQJyAooeZvVP24llf1ebIQUEAA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:32:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:32:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: wSyeUTTeqdt8mPFPAACY, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:33:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: wSyeUTTeqdt8mPFPAACY[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:33:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIzODIsImV4cCI6MTc1ODg1Mzk4Mn0.wH9XWY6KKHb96MP4IlEtsET7kw_i2W_3rB2mK5wY6Ik[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:33:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:33:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: o5MTn7K0ZWO9CrZHAACa, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:34:37 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: o5MTn7K0ZWO9CrZHAACa[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:38:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIzODIsImV4cCI6MTc1ODg1Mzk4Mn0.wH9XWY6KKHb96MP4IlEtsET7kw_i2W_3rB2mK5wY6Ik[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:38:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:38:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: S7SkprvkRvJBbQziAACc, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:39:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: S7SkprvkRvJBbQziAACc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:40:57 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzIzODIsImV4cCI6MTc1ODg1Mzk4Mn0.wH9XWY6KKHb96MP4IlEtsET7kw_i2W_3rB2mK5wY6Ik[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:40:57 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:40:57 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: v2pTfkcaeNgErA8KAACe, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:41:06 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: v2pTfkcaeNgErA8KAACe[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:43:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzI5ODIsImV4cCI6MTc1ODg1NDU4Mn0.BKUzZrO6zZGOwjesAujdbdfFEtbvzDZB1_0M0HbKNXQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:43:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:43:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: R03-MsV_Vm26_XQaAACg, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:44:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: R03-MsV_Vm26_XQaAACg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzI5ODIsImV4cCI6MTc1ODg1NDU4Mn0.BKUzZrO6zZGOwjesAujdbdfFEtbvzDZB1_0M0HbKNXQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: XJ1jofSNAWybnfqCAACi, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: XJ1jofSNAWybnfqCAACi[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMxMzMsImV4cCI6MTc1ODg1NDczM30.itYj-CObRrBGioLTxX3Usem1FB8RssYRm3p9RPZJJ1s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:45:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: o27heXEmcFBUqJYlAACk, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:46:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: o27heXEmcFBUqJYlAACk[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:46:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMxOTQsImV4cCI6MTc1ODg1NDc5NH0.cskDBkrdfenMusJ4zpZEYa65PtGQXWpSrlLT1CQIi14[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:46:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:46:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: rvGlBKKTPGggwcMqAACm, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:48:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: rvGlBKKTPGggwcMqAACm[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:48:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMyODUsImV4cCI6MTc1ODg1NDg4NX0.kQgFWo49QD7Aqz5XHY8WZzjWrY3xTSL2QyKsNEfu1uI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:48:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:48:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: tOB7tQt94I7wORhtAACo, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:48:50 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: tOB7tQt94I7wORhtAACo[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMzNDAsImV4cCI6MTc1ODg1NDk0MH0.4yLg-zY5pOZrRhtzICbIVXqyzzjbKwVugQ93DNvSQD8[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: biaYAp9NSMuU6040AACr, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: biaYAp9NSMuU6040AACr[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMyODUsImV4cCI6MTc1ODg1NDg4NX0.kQgFWo49QD7Aqz5XHY8WZzjWrY3xTSL2QyKsNEfu1uI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:51 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 1_H4GjOfNCIXQKOlAACt, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 1_H4GjOfNCIXQKOlAACt[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:56 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMzOTYsImV4cCI6MTc1ODg1NDk5Nn0.JkC6X55ieVBllWyB2xYaDnf1AKz7ExbOsMtJIrvgoIQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:56 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:49:56 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: -T0l0v2Ad14JqraaAACv, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:50:41 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: -T0l0v2Ad14JqraaAACv[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMzOTYsImV4cCI6MTc1ODg1NDk5Nn0.JkC6X55ieVBllWyB2xYaDnf1AKz7ExbOsMtJIrvgoIQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: tTU5FCTCXKy_Ht3fAACx, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:44 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: tTU5FCTCXKy_Ht3fAACx[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:44 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM1MDQsImV4cCI6MTc1ODg1NTEwNH0.GrXZMq_k03POPv0ziZLLUBPm8e51OoIjotA7pLZ2n-4[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:44 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:51:44 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: szD6n0QuuyFDjOYhAACz, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:52:54 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: szD6n0QuuyFDjOYhAACz[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:54:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM1MDQsImV4cCI6MTc1ODg1NTEwNH0.GrXZMq_k03POPv0ziZLLUBPm8e51OoIjotA7pLZ2n-4[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:54:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:54:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Nxshe-2HOMREqzKkAAC1, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:55:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Nxshe-2HOMREqzKkAAC1[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM1MDQsImV4cCI6MTc1ODg1NTEwNH0.GrXZMq_k03POPv0ziZLLUBPm8e51OoIjotA7pLZ2n-4[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: nemm0caEYCWhZVl_AAC3, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: nemm0caEYCWhZVl_AAC3[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM3ODUsImV4cCI6MTc1ODg1NTM4NX0.j_x3RTIUAMwD66Y4By2T6F-ehx6IKZJqfpBx1I9L_lE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:56:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Z3srNRYqb45QHebpAAC5, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:57:35 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Z3srNRYqb45QHebpAAC5[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:57:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM3ODUsImV4cCI6MTc1ODg1NTM4NX0.j_x3RTIUAMwD66Y4By2T6F-ehx6IKZJqfpBx1I9L_lE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:57:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:57:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: M3OwQbIl7is5xbbOAAC7, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:58:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: M3OwQbIl7is5xbbOAAC7[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:58:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM5MTksImV4cCI6MTc1ODg1NTUxOX0.l103ZaukhvfhnPrzwxTzqj8o_6PC8kuePb1dj90Iz0M[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:58:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 8:58:39 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: MaWXwtODIxSWBhZvAAC9, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:00:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: MaWXwtODIxSWBhZvAAC9[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzM5MTksImV4cCI6MTc1ODg1NTUxOX0.l103ZaukhvfhnPrzwxTzqj8o_6PC8kuePb1dj90Iz0M[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Os3vIBFDYX1UTAG4AAC_, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:20 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Os3vIBFDYX1UTAG4AAC_[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQwODEsImV4cCI6MTc1ODg1NTY4MX0.MdZAFeimkrld8YKNNzo5qs539XVm2toF40zmrXfYpe0[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:01:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: qVW7S6kjHGRATLYrAADB, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:02:46 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: qVW7S6kjHGRATLYrAADB[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:02:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:02:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:02:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Mgs4FRj1GDmMBWk0AADD, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:06:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Mgs4FRj1GDmMBWk0AADD[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:06:30 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:06:30 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:06:30 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Db7aY8pmxTaRRdTkAADF, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:09:20 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Db7aY8pmxTaRRdTkAADF[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:09:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:09:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:09:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: w3_4gpTcvYWISAa7AADH, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:13:44 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: w3_4gpTcvYWISAa7AADH[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:14:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:14:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:14:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: BCKjfLNI0gZktrKEAADJ, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:16:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: BCKjfLNI0gZktrKEAADJ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:17:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:17:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:17:25 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: oP2JNZJsEj0G0Tp2AADL, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: oP2JNZJsEj0G0Tp2AADL[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzQxNjksImV4cCI6MTc1ODg1NTc2OX0.s2nHP8dQMJd_bYyq2bYGWn6ESYT3eY7QnXBN8KDSicI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: v8_aKGStPq7ScuJNAADN, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:54 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: v8_aKGStPq7ScuJNAADN[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzUxMzQsImV4cCI6MTc1ODg1NjczNH0.NXN2UVTER0leEpzOG7Ck8RLwwt1yoh14S0YiSZk_qpc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:18:55 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: XJXnSVW8bBC_7wTyAADP, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:19:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: XJXnSVW8bBC_7wTyAADP[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:19:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzUxNTQsImV4cCI6MTc1ODg1Njc1NH0.KARa6zhmnRA8hzi8cHk1ip6nGWhZuBFjqzJ11rZj2JU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:19:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:19:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: dtRBHvpH9AX349RoAADR, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:20:24 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: dtRBHvpH9AX349RoAADR[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:21:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzUxNTQsImV4cCI6MTc1ODg1Njc1NH0.KARa6zhmnRA8hzi8cHk1ip6nGWhZuBFjqzJ11rZj2JU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:21:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:21:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: wmyx2m2i2tFi8NQ2AADT, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:22:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: wmyx2m2i2tFi8NQ2AADT[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:22:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzUzNzMsImV4cCI6MTc1ODg1Njk3M30.s8xHvY8x4-Z2wJAvm-l4n2kFAifVJJw2QLcCULv0-To[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:22:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:22:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: o0p92lFmk4Q7DlOTAADV, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:03 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: o0p92lFmk4Q7DlOTAADV[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzUzNzMsImV4cCI6MTc1ODg1Njk3M30.s8xHvY8x4-Z2wJAvm-l4n2kFAifVJJw2QLcCULv0-To[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:45 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:46 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: TRpsC-j7Oc8ug4glAADX, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: TRpsC-j7Oc8ug4glAADX[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU0OTMsImV4cCI6MTc1ODg1NzA5M30.xydLm2xjHTfF3RJZbtmH_5YLnr1B4CIJrawrH845mKQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:24:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Ov_Nve-26EM2r_BEAADZ, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:25:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Ov_Nve-26EM2r_BEAADZ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:25:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU0OTMsImV4cCI6MTc1ODg1NzA5M30.xydLm2xjHTfF3RJZbtmH_5YLnr1B4CIJrawrH845mKQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:25:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:25:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Xh4DlX2pK1l83SS8AADb, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:25:54 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Xh4DlX2pK1l83SS8AADb[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:26:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU1OTYsImV4cCI6MTc1ODg1NzE5Nn0.ORQkXGqre9qECR-9-mcBYX0HaxIhAF3gWfqw25Q3CL8[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:26:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:26:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: slQcq6brdT0E_qv4AADd, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:27:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: slQcq6brdT0E_qv4AADd[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:27:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU2MzMsImV4cCI6MTc1ODg1NzIzM30.pjVJU_suoAN2FJSgHa6aXry-FeehHmQ7oNiRLvDs730[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:27:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:27:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: UxDJkdDJb7fJRGxyAADg, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:27:15 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: UxDJkdDJb7fJRGxyAADg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU3NTMsImV4cCI6MTc1ODg1NzM1M30.vZupKS_9SCvq5yHbt5Sfo2c2n0FPRG5jmxbdu_CkoGs[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: aZyE6JQB-9ClwxP-AADi, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: aZyE6JQB-9ClwxP-AADi[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU3NjIsImV4cCI6MTc1ODg1NzM2Mn0.CZsR8DS3Rzh5m3zFGDgbVbxrclYYJ1DGOpUyURiwDKo[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:29:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 9GThjZlUJW74EnNtAADk, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:30:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 9GThjZlUJW74EnNtAADk[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:30:37 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU4MzcsImV4cCI6MTc1ODg1NzQzN30.9BU0EMGRId7evO9hp5BBH-nGB0p9R3PKn-bt8o6Eukw[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:30:37 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:30:37 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: v6x7XLPeVIkdPB8kAADm, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:31:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: v6x7XLPeVIkdPB8kAADm[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:33:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU5ODAsImV4cCI6MTc1ODg1NzU4MH0.zezTlDEYN73jUl7np_z5Igwsl5eKC8FvLpwjpbrpZFM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:33:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:33:00 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: MZiFY6MRAFezn3CJAADo, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:34:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: MZiFY6MRAFezn3CJAADo[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzU5ODAsImV4cCI6MTc1ODg1NzU4MH0.zezTlDEYN73jUl7np_z5Igwsl5eKC8FvLpwjpbrpZFM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Fn_fHEWqm8NSq5N9AADq, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Fn_fHEWqm8NSq5N9AADq[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzYxMjIsImV4cCI6MTc1ODg1NzcyMn0.0LRNYM5UDCsoyvDDLo2NRNvFzQ4K3QLlprGceVVloBk[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: v9Exul7BHU45LluZAADs, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:35:57 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: v9Exul7BHU45LluZAADs[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzYxNzEsImV4cCI6MTc1ODg1Nzc3MX0.H_E50VdDnBVFLbtkpKz55YyhNFd7jXIl_WACkCxeO8E[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: SEq4vjGxucLlShGXAADu, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: SEq4vjGxucLlShGXAADu[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzYxOTQsImV4cCI6MTc1ODg1Nzc5NH0.ratlb3Jhp-uY4v9k4RmxV5etCBtwscYv24pqKxa7GDQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: x8457VBTAV3FjWVnAADw, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:36:57 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: x8457VBTAV3FjWVnAADw[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:37:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzYyMzQsImV4cCI6MTc1ODg1NzgzNH0.o2cqkIDMev6-0oW3m2CEMPzcaZ2_bjxyGiNXp3HeblY[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:37:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:37:14 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: VSecLSSKp7aZXolMAADy, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:37:40 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: VSecLSSKp7aZXolMAADy[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:40:07 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzY0MDcsImV4cCI6MTc1ODg1ODAwN30.jnOQZQpTkmBxK6M_bw5P1JTdaqNjS0oL1l4HyPXAC1o[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:40:07 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:40:07 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: dx5bcKzvsFJgxIPtAAD0, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:40:37 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: dx5bcKzvsFJgxIPtAAD0[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:41:29 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzY0ODksImV4cCI6MTc1ODg1ODA4OX0.bgPkMSnlivJJO6irEsHW5I8A59PVhDGsCssuOBVCt3c[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:41:29 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:41:29 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: _Vz6UxWYlcM5cb-NAAD2, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:42:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: _Vz6UxWYlcM5cb-NAAD2[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:46:15 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzY3NzUsImV4cCI6MTc1ODg1ODM3NX0.LY7Eg06dYxzGEwLVY6PqyR9vBhNnztYPKfo8uwpz2mg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:46:15 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:46:15 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 0IpBR1wy8IRvMeu5AAD4, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:46:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 0IpBR1wy8IRvMeu5AAD4[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:50:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzcwMTEsImV4cCI6MTc1ODg1ODYxMX0.CwYA8LQDZPlftz9wcESww-p_qtS59shewAgAGJ_8drw[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:50:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:50:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: TqZir4IrifhUqu3iAAD6, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:51:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: TqZir4IrifhUqu3iAAD6[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzcwMTEsImV4cCI6MTc1ODg1ODYxMX0.CwYA8LQDZPlftz9wcESww-p_qtS59shewAgAGJ_8drw[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: D4eIKHGYgFM8oGf-AAD8, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: D4eIKHGYgFM8oGf-AAD8[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzcxODUsImV4cCI6MTc1ODg1ODc4NX0.REItkEjU3JLZFJGdft9Rgult9XL-jc9lTchT9tek8BA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:05 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: hZDh6YqL0q42Xi6gAAD-, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: hZDh6YqL0q42Xi6gAAD-[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzcyMTEsImV4cCI6MTc1ODg1ODgxMX0.9_FMwW-Su1A2CvnoOBisc4eefJ00-E52yi7axMzYdxc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:53:31 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: aXnNXQ_laSiUOyyvAAEA, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:54:41 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: aXnNXQ_laSiUOyyvAAEA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:55:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzcyMTEsImV4cCI6MTc1ODg1ODgxMX0.9_FMwW-Su1A2CvnoOBisc4eefJ00-E52yi7axMzYdxc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:55:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:55:52 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: cDQ2cNCueQwPij4XAAEC, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:56:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: cDQ2cNCueQwPij4XAAEC[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:56:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzczNjIsImV4cCI6MTc1ODg1ODk2Mn0.T_6jZA4v3bBuD47G07es4CkeM__M6_PaJgcEKvfGJ3s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:56:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:56:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: YpJkYAG1w0omdv4GAAEE, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:56:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: YpJkYAG1w0omdv4GAAEE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:08 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0MjgsImV4cCI6MTc1ODg1OTAyOH0.qNe3P6OUEuMp7xH8nYhUOwz9Bbf9tx-EJSVy_Kd4a18[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:08 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:08 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: dzfTwFLCfeFjqGhyAAEG, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: dzfTwFLCfeFjqGhyAAEG[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0MzgsImV4cCI6MTc1ODg1OTAzOH0.nySYQ_K3TGEkL-pACIOpXomEJeCbOcjX3Z43vWHxQWM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: svb1eE9aLIiV-dtaAAEI, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: svb1eE9aLIiV-dtaAAEI[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0NTQsImV4cCI6MTc1ODg1OTA1NH0.x0VoLEDzq8AFP0SKmZQr7INiUnRjV6jRNXwKUos6gR0[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:34 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: AXhc56kYUffk8lf5AAEK, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:54 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: AXhc56kYUffk8lf5AAEK[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0NzgsImV4cCI6MTc1ODg1OTA3OH0.UmcwH8bVU7IHFGW9w3a02Mgj1gIY4Fp5UhSOqpBf7QQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:57:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: F2BTQwmjQIVTZE7hAAEM, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 9:59:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: F2BTQwmjQIVTZE7hAAEM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:01:35 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0NzgsImV4cCI6MTc1ODg1OTA3OH0.UmcwH8bVU7IHFGW9w3a02Mgj1gIY4Fp5UhSOqpBf7QQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:01:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:01:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 6qjG2p1fBJht1QULAAEO, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:02:20 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 6qjG2p1fBJht1QULAAEO[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc0NzgsImV4cCI6MTc1ODg1OTA3OH0.UmcwH8bVU7IHFGW9w3a02Mgj1gIY4Fp5UhSOqpBf7QQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 0njQ4Dx-g2kSDMVbAAEQ, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:20 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 0njQ4Dx-g2kSDMVbAAEQ[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc5MjEsImV4cCI6MTc1ODg1OTUyMX0.SbP8ZhyFXZ1HoRtmoL8kWv1MZC36xrZpHbFY4aughcg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:21 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: a7afN3dcgX6nlUxlAAES, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:05:58 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: a7afN3dcgX6nlUxlAAES[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc5NjIsImV4cCI6MTc1ODg1OTU2Mn0.dSTAe81H3qxpCjyaOOi5K2Z6SfSb0sqthEqDa1AZAG4[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Y8CC3aWS2vNEBfvQAAEU, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:04 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Y8CC3aWS2vNEBfvQAAEU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4Mzc5NjksImV4cCI6MTc1ODg1OTU2OX0.HDIG3AdWW6CHMg6wwU_cCTpzQUUfhrTmyu3yWPpUEbU[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:06:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: uZOPBv920d9z6z0LAAEW, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:09:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: uZOPBv920d9z6z0LAAEW[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:10:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzgyNTksImV4cCI6MTc1ODg1OTg1OX0.tm1OlZyBslh9wgUwZf6ZWyasnYIZEBd95xY4tcGfg9s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:10:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:10:59 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: uVEk_byiUjir6jokAAEY, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:12:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: uVEk_byiUjir6jokAAEY[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:13:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzgyNTksImV4cCI6MTc1ODg1OTg1OX0.tm1OlZyBslh9wgUwZf6ZWyasnYIZEBd95xY4tcGfg9s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:13:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:13:11 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: 6uTnZgX6xrdwuh6lAAEa, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:13:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: 6uTnZgX6xrdwuh6lAAEa[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:01 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDEsImV4cCI6MTc1ODg2MDY0MX0.buFlM80VzBRE8fcXsUIfp3JPD6X2mso7plLQvYaVimE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Y0mxVNoXzaXSw_l_AAEc, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDEsImV4cCI6MTc1ODg2MDY0MX0.buFlM80VzBRE8fcXsUIfp3JPD6X2mso7plLQvYaVimE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:02 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: _6ldv4_DXBTvf5OCAAEe, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDksImV4cCI6MTc1ODg2MDY0OX0.SgUE1_zw65NWSo5mUjsYr-BvHiyoBAu9nVzEYdVIA2s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: FX06q1FAazOAM3N_AAEg, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNzgsImV4cCI6MTc1ODg2MDY3OH0.gH5heyFC25z5roHY_Xo3I6uWsqGP2BwiFXeP9mwEaMg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:38 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: Dz2YRUr2QSkQApnIAAEi, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:46 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Y0mxVNoXzaXSw_l_AAEc[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:47 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: _6ldv4_DXBTvf5OCAAEe[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:49 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: Dz2YRUr2QSkQApnIAAEi[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:24:54 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: FX06q1FAazOAM3N_AAEg[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:53:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDEsImV4cCI6MTc1ODg2MDY0MX0.buFlM80VzBRE8fcXsUIfp3JPD6X2mso7plLQvYaVimE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:53:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:53:19 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: EtYUvl0koFpMKyIPAAEl, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:53:36 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: EtYUvl0koFpMKyIPAAEl[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:54:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDEsImV4cCI6MTc1ODg2MDY0MX0.buFlM80VzBRE8fcXsUIfp3JPD6X2mso7plLQvYaVimE[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:54:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:54:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: AEc2_HiePVMFGa_dAAEn, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 10:55:18 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: AEc2_HiePVMFGa_dAAEn[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:03:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDksImV4cCI6MTc1ODg2MDY0OX0.SgUE1_zw65NWSo5mUjsYr-BvHiyoBAu9nVzEYdVIA2s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:03:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:03:09 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: fv-iv3CFfufssXOyAAEp, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:03:53 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: fv-iv3CFfufssXOyAAEp[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:07:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4NDE2NTMsImV4cCI6MTc1ODg2MzI1M30.GQhWQlvvJSDdlsuuTL9D7X_Tq_dDHu1s_U_M6a5X-FA[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:07:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:07:33 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: rhKEn4JjAwddxy-gAAEr, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:07:35 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: rhKEn4JjAwddxy-gAAEr[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4NDI0NzIsImV4cCI6MTc1ODg2NDA3Mn0.ZIVzft5MgOMipVZADZ2iTt8xh1ilX0x5mhGJQLa-6kM[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:13 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: rH5zLXqy0Ux5rrTgAAEt, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:22 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: rH5zLXqy0Ux5rrTgAAEt[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDksImV4cCI6MTc1ODg2MDY0OX0.SgUE1_zw65NWSo5mUjsYr-BvHiyoBAu9nVzEYdVIA2s[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:21:27 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: E7ZJEt9M5DVa93m-AAEv, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/25/2025, 11:22:12 PM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: E7ZJEt9M5DVa93m-AAEv[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:13:39 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting deep OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:13:39 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:13:39 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mDeep OTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:13:39 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:40:45 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MDY3MDIsImV4cCI6MTc1ODgyODMwMn0.oyifjmDG_eDODglVRxoAKAKHe9cg6OA4rT8UJ-mq-TQ[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:40:45 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:40:45 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: TxqiauW5wNDVi-vPAAEx, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:41:30 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: TxqiauW5wNDVi-vPAAEx[39m
+[32m[Nest] 38604  - [39m09/26/2025, 2:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 2:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 3:13:05 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 3:13:05 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 4:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 4:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 5:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 5:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting deep OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mDeep OTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:38 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDEsImV4cCI6MTc1ODg2MDY0MX0.buFlM80VzBRE8fcXsUIfp3JPD6X2mso7plLQvYaVimE[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:38 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:38 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: GA-pUg93MGSRkcs1AAEz, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:38 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: GA-pUg93MGSRkcs1AAEz[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:40 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzkwNDksImV4cCI6MTc1ODg2MDY0OX0.SgUE1_zw65NWSo5mUjsYr-BvHiyoBAu9nVzEYdVIA2s[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:40 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:40 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: UiP184LG2IHPjIwoAAE1, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:43:40 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: UiP184LG2IHPjIwoAAE1[39m
+[32m[Nest] 38604  - [39m09/26/2025, 7:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 7:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:03:01 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MDY3MDIsImV4cCI6MTc1ODgyODMwMn0.oyifjmDG_eDODglVRxoAKAKHe9cg6OA4rT8UJ-mq-TQ[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:03:01 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:03:01 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: yh3iiylRh7WRb39CAAE3, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:03:46 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: yh3iiylRh7WRb39CAAE3[39m
+[32m[Nest] 38604  - [39m09/26/2025, 9:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 9:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:11:17 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake auth token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZXYtdXNlci1pZCIsInJvbGUiOiJhZG1pbiIsImluc3RpdHV0aW9uSWQiOiJkZXYtaW5zdGl0dXRpb24iLCJpYXQiOjE3NTg4MzMzNDAsImV4cCI6MTc1ODg1NDk0MH0.4yLg-zY5pOZrRhtzICbIVXqyzzjbKwVugQ93DNvSQD8[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:11:17 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mHandshake authorization header: undefined[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:11:17 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32m✅ Dev client connected: WNkhPCtnWJgQ_S0BAAE5, User: dev-user-id[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:11:18 AM [32m    LOG[39m [38;5;3m[VotingGateway] [39m[32mClient disconnected: WNkhPCtnWJgQ_S0BAAE5[39m
+[32m[Nest] 38604  - [39m09/26/2025, 11:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 11:00:00 AM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting deep OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 12:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mDeep OTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 1:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 2:00:04 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 2:00:04 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 3:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 3:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 4:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 4:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 5:02:45 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 5:02:45 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:01:05 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting deep OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:01:05 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:01:05 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 6:01:05 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mDeep OTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 7:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 7:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 8:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 9:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 9:00:00 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:01:09 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mStarting OTP cleanup job...[39m
+[32m[Nest] 38604  - [39m09/26/2025, 10:01:09 PM [32m    LOG[39m [38;5;3m[OtpCleanupService] [39m[32mOTP cleanup completed. Removed 0 expired OTPs.[39m

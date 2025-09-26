@@ -45,7 +45,7 @@ export class AuthService {
     });
     const hashedRefresh = await bcrypt.hash(refreshToken, 10);
     await this.usersService.updateRefreshToken(user.id, hashedRefresh);
-    await this.auditService.log('USER_LOGIN', user.institutionId || null, user.id, null);
+    await this.auditService.log('USER_LOGIN', user.id, user.institutionId || null, null);
     return { accessToken, refreshToken };
   }
 
@@ -69,7 +69,7 @@ export class AuthService {
       phoneNumber: data.phoneNumber || null,
       isVerified: false
     });
-    await this.auditService.log('USER_REGISTER', data.institutionId || null, user.id, null);
+    await this.auditService.log('USER_REGISTER', user.id, null, null);
     
     // Return user info without tokens - user needs to verify email first
     return {
